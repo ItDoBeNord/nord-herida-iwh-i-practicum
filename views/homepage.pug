@@ -1,0 +1,19 @@
+extends layout
+block content
+  header
+    h1 Plant register
+    a(href="/update-cobj") Add to this table
+  section
+    table
+      thead
+        tr
+          each label in fields
+            th(scope="col")= label
+      tbody
+        each plant in plants
+          tr
+            each label,key in fields
+              td= plant[key] || '—'
+        else
+          tr
+            td(colspan="3") Add your first plant to start the register.

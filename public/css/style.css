@@ -1,58 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
-
-body, * {
-    font-family: 'Roboto', sans-serif;
-    margin: 0;
-    padding: 0;
-}
-
-h1 {
-    margin: 1rem;
-}
-
-.cards {
-    display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-    flex-wrap: wrap;
-}
-
-.card {
-    flex-basis: 31%;
-    margin: 1rem 0.4rem;
-    padding: 1rem 0.4rem 2.5rem 0.4rem;
-    border: solid 1px lightgrey;
-    border-radius: 15px;
-    box-shadow: 3px 2px 6px lightgrey;
-}
-
-.card__email {
-    font-size: 1rem;
-}
-
-.form-wrapper {
-    font-size: 18px;
-    max-width: 768px;
-    margin: 2rem auto;
-    padding: 2rem;
-    border: solid 1px lightgrey;
-    border-radius: 15px;
-    box-shadow: 3px 2px 6px lightgrey;
-}
-
-label, input {
-    margin-top: 5px;
-    display: block;
-    font-size: inherit;
-}
-
-input[type="text"] {
-    padding: .25rem;
-}
-
-input[type="submit"] {
-    background-color: lightgrey;
-    border: none;
-    padding: .375rem 1rem;
-    margin-top: 10px;
-}
+body{margin:0;background:#f5f5ed;color:#183e34;font:1rem/1.6 system-ui}
+main{width:min(92%,940px);margin:9vh auto}
+small{letter-spacing:.18em;font-weight:bold}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:1rem 0 2rem}
+h1{font:normal clamp(2.6rem,7vw,5rem) Georgia;margin:0}
+a{color:#176049;text-underline-offset:5px}
+section,form{background:white;border-top:4px solid #26604b;overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left}
+th,td{padding:1rem;border-bottom:1px solid #dde5da;overflow-wrap:anywhere}
+th{background:#e3ecd9}
+td:nth-child(2){font-style:italic}
+form{padding:2rem;max-width:32rem}
+input,button{font:inherit;padding:.65rem;border:1px solid #709080;border-radius:5px}
+input{display:block;width:100%;box-sizing:border-box;margin:.3rem 0 1rem}
+button{background:#18513e;color:white;cursor:pointer;padding-inline:2rem}
+[role=alert]{color:#98261a}

@@ -1,0 +1,12 @@
+extends layout
+block content
+  header
+    h1 Add a plant
+    a(href="/") Return to the homepage
+  form(method="post" action="/update-cobj")
+    if error
+      p(role="alert")= error
+    each label,key in fields
+      label(for=key)= label
+      input(id=key name=key required maxlength="150" value=values[key])
+    button Save plant
