@@ -1,6 +1,6 @@
 # Plant register
 
-Plant list — run `npm run setup` to generate the test account link here.
+Plant list — [Open in HubSpot](https://app.hubspot.com/contacts/52474842/objects/2-75101460/views/all/list)
 
 This Express app reads a HubSpot custom object and creates records from a Pug form. The three text fields are Name, Species and Light requirements. The Plant schema allows associations with contacts.
 
